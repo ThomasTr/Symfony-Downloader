@@ -31,7 +31,7 @@ jobs:
 
       - name: 🛠️ Setup PHP extensions cache
         id: extcache
-        uses: shivammathur/cache-extensions@c33688ce81fd884ddd70d51cadeb62b6fb974750 # 1.15.8
+        uses: shivammathur/cache-extensions@0769e8b0c165c62888174c0fe66557ca1616ae45 # 1.15.12
         with:
           key: ${{ runner.os }}-php-ext-${{ hashFiles('composer.lock') }}
           php-version: '8.5'
