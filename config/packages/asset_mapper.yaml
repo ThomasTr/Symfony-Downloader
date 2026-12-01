@@ -4,4 +4,4 @@ asset_mapper:
     paths:
         - assets/
     metadata_dir: '%kernel.project_dir%/var/assets'
-    minimum_release_age: 604800
+    minimum_release_age: 259200 # 3 Tage, wie Composer-/npm-Cooldown
