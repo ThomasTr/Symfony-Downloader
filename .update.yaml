@@ -5,6 +5,12 @@
 
 tags: [composer, symfony]
 
+# AssetMapper (bootstrap, centrifuge, stimulus …).
+custom:
+  - name: importmap
+    outdated: bin/console importmap:outdated
+    update: bin/console importmap:update
+
 # Nach erfolgreichem Commit-Batch: Release -> Docker-Build (GitHub Actions) ->
 # Deploy-Compose bumpen -> Komodo-Deploy (startet automatisch nach dem Push).
 #
