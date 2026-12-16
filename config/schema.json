@@ -2629,7 +2629,8 @@
                                                                         },
                                                                         {
                                                                             "type": [
-                                                                                "boolean"
+                                                                                "boolean",
+                                                                                "string"
                                                                             ]
                                                                         }
                                                                     ]
@@ -3059,7 +3060,8 @@
                                                                                     },
                                                                                     {
                                                                                         "type": [
-                                                                                            "boolean"
+                                                                                            "boolean",
+                                                                                            "string"
                                                                                         ]
                                                                                     }
                                                                                 ]
