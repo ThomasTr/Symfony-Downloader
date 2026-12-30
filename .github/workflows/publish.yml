@@ -9,7 +9,7 @@ permissions:
 
 jobs:
     push_to_registry:
-        runs-on: ubuntu-latest
+        runs-on: ubuntu-26.04
 
         steps:
             - name: Check out the repo
